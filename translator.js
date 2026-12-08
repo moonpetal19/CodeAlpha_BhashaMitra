@@ -247,11 +247,21 @@ async function translateText(
         );
     }
 
-    if (!response.ok) {
-        throw new Error(
-            "Translation service is currently unavailable."
-        );
-    }
+    
+if (!response.ok) {
+    const errorDetails = await response.text();
+
+    console.error(
+        "[MyMemory API ERROR]",
+        "Status:", response.status,
+        "Details:", errorDetails.slice(0, 1000)
+    );
+
+    throw new Error(
+        `Translation service returned HTTP ${response.status}.`
+    );
+}
+
 
     const data = await response.json();
 
