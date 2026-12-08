@@ -1,0 +1,18 @@
+{
+  "name": "bhashamitra",
+  "version": "1.0.0",
+  "description": "BhashaMitra - Every Language. One Connection.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "franc": "^6.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
