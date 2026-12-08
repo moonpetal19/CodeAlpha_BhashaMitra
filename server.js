@@ -214,11 +214,12 @@ app.post("/api/translate", async (req, res) => {
 // SERVER START
 // =====================================
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
 
     console.log("\n================================");
     console.log(" BHASHAMITRA SERVER STARTED!");
     console.log(` http://localhost:${PORT}`);
+    console.log(` Network access enabled on port ${PORT}`);
     console.log("================================\n");
 
 });
