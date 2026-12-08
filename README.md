@@ -37,6 +37,7 @@ BhashaMitra/
 │   └── translator.js
 ├── .gitignore
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
@@ -52,13 +53,13 @@ BhashaMitra/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/moonpetal19/CodeAlpha_BhashaMitra.git
    ```
 
 2. Navigate into the project:
 
    ```bash
-   cd BhashaMitra
+   cd CodeAlpha_BhashaMitra
    ```
 
 3. Install dependencies:
